@@ -1,0 +1,44 @@
+{
+  "image": "moneyfriend-prod-app:split-home-20261028T073922Z",
+  "health": "ok",
+  "change": "restore Home Loan marketing and add separate English Utility Home Loan with shared follow-up flow",
+  "unrelated_template_bindings_unchanged": 25,
+  "opening_bindings": 27,
+  "campaigns": 14,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_campaigns_conversations_imports_and_names_unchanged": true,
+  "tests": {
+    "local_full_suite": 867,
+    "vps_targeted": 79
+  },
+  "live_campaigns": [
+    {
+      "key": "home_loan",
+      "title": "Home Loan",
+      "languages": [
+        "en",
+        "hi"
+      ],
+      "template": "monyfriend_home_loan_intro_v1",
+      "status": "APPROVED",
+      "header": "IMAGE",
+      "readiness": ""
+    },
+    {
+      "key": "utility_home_loan",
+      "title": "Utility Home Loan",
+      "languages": [
+        "en"
+      ],
+      "template": "utility_demo",
+      "status": "APPROVED",
+      "header": "NONE",
+      "readiness": ""
+    }
+  ],
+  "public_dashboard_build_verified": true,
+  "deployment_directory": "/opt/moneyfriend/deployment/split-home-20261028T073922Z-r3"
+}

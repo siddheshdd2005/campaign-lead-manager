@@ -1,0 +1,16 @@
+{
+  "image": "moneyfriend-prod-app:import-names-20261028T053111Z",
+  "health": "ok",
+  "change": "exclude repeated and invalid names in future imports; retain existing records",
+  "template_bindings_unchanged": 26,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_imports_and_names_unchanged": true,
+  "tests": {
+    "local_focused": 665,
+    "vps_full_suite": 840
+  },
+  "public_dashboard_build_verified": true
+}

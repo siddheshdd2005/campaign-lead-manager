@@ -1,0 +1,41 @@
+{
+  "image": "moneyfriend-prod-app:live-inbox-20261027T065411Z",
+  "health": "ok",
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "template_bindings_unchanged": 26,
+  "tests_passed": 813,
+  "live_verification": {
+    "visible_conversations": 38,
+    "modes": {
+      "live": 35,
+      "simulation": 3
+    },
+    "backfill": {
+      "version": 1,
+      "processed": 164,
+      "qualifying_messages": 98
+    },
+    "unannotated_inbound": 0,
+    "public_https_event_stream": "passed",
+    "event_latency_seconds": 0.936,
+    "updated_dashboard_bundle": true,
+    "records_preserved": true,
+    "record_counts_before": {
+      "campaigns": 23,
+      "conversations": 12689,
+      "customers": 16739,
+      "messages": 13006,
+      "recipients": 17598
+    },
+    "record_counts_after": {
+      "campaigns": 23,
+      "conversations": 12689,
+      "customers": 16739,
+      "messages": 13006,
+      "recipients": 17598
+    },
+    "real_messages_sent_during_verification": 0
+  }
+}

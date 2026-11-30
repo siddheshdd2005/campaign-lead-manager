@@ -1,0 +1,27 @@
+﻿campaign,language,image_filename,prompt_path
+Personal Loan,English,moneyfriend-personal-loan-en-12x7-v3.png,docs/image-prompts/personal_loan-en.txt
+Personal Loan,Hindi,moneyfriend-personal-loan-hi-12x7-v3.png,docs/image-prompts/personal_loan-hi.txt
+Home Loan,English,moneyfriend-home-loan-en-12x7-v3.png,docs/image-prompts/home_loan-en.txt
+Home Loan,Hindi,moneyfriend-home-loan-hi-12x7-v3.png,docs/image-prompts/home_loan-hi.txt
+Business Loan,English,moneyfriend-business-loan-en-12x7-v3.png,docs/image-prompts/business_loan-en.txt
+Business Loan,Hindi,moneyfriend-business-loan-hi-12x7-v3.png,docs/image-prompts/business_loan-hi.txt
+Loan Against Property,English,moneyfriend-loan-against-property-en-12x7-v3.png,docs/image-prompts/loan_against_property-en.txt
+Loan Against Property,Hindi,moneyfriend-loan-against-property-hi-12x7-v3.png,docs/image-prompts/loan_against_property-hi.txt
+Education Loan,English,moneyfriend-education-loan-en-12x7-v3.png,docs/image-prompts/education_loan-en.txt
+Education Loan,Hindi,moneyfriend-education-loan-hi-12x7-v3.png,docs/image-prompts/education_loan-hi.txt
+Vehicle Loan,English,moneyfriend-vehicle-loan-en-12x7-v3.png,docs/image-prompts/vehicle_loan-en.txt
+Vehicle Loan,Hindi,moneyfriend-vehicle-loan-hi-12x7-v3.png,docs/image-prompts/vehicle_loan-hi.txt
+Life Insurance,English,moneyfriend-life-insurance-en-12x7-v3.png,docs/image-prompts/life_insurance-en.txt
+Life Insurance,Hindi,moneyfriend-life-insurance-hi-12x7-v3.png,docs/image-prompts/life_insurance-hi.txt
+Health Insurance,English,moneyfriend-health-insurance-en-12x7-v3.png,docs/image-prompts/health_insurance-en.txt
+Health Insurance,Hindi,moneyfriend-health-insurance-hi-12x7-v3.png,docs/image-prompts/health_insurance-hi.txt
+General Insurance,English,moneyfriend-general-insurance-en-12x7-v3.png,docs/image-prompts/general_insurance-en.txt
+General Insurance,Hindi,moneyfriend-general-insurance-hi-12x7-v3.png,docs/image-prompts/general_insurance-hi.txt
+All Loan Products,English,moneyfriend-loans-en-12x7-v3.png,docs/image-prompts/loans-en.txt
+All Loan Products,Hindi,moneyfriend-loans-hi-12x7-v3.png,docs/image-prompts/loans-hi.txt
+All Insurance Products,English,moneyfriend-insurance-en-12x7-v3.png,docs/image-prompts/insurance-en.txt
+All Insurance Products,Hindi,moneyfriend-insurance-hi-12x7-v3.png,docs/image-prompts/insurance-hi.txt
+Loans and Insurance,English,moneyfriend-loans-insurance-en-12x7-v3.png,docs/image-prompts/loans_insurance-en.txt
+Loans and Insurance,Hindi,moneyfriend-loans-insurance-hi-12x7-v3.png,docs/image-prompts/loans_insurance-hi.txt
+Partner with Money Friend,English,moneyfriend-partner-en-12x7-v2.png,docs/image-prompts/agent_partnership-en.txt
+Partner with Money Friend,Hindi,moneyfriend-partner-hi-12x7-v1.png,docs/image-prompts/agent_partnership-hi.txt

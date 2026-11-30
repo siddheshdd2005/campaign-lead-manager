@@ -1,0 +1,11 @@
+{
+  "image": "moneyfriend-prod-app:hide-contacts-20261027T055252Z",
+  "health": "ok",
+  "change": "Contacts dashboard page hidden; old links redirect to Overview",
+  "template_bindings_unchanged": 26,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "browser_redirect_verified": true
+}

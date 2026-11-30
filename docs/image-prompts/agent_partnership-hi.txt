@@ -1,0 +1,18 @@
+INPUT FILES
+Image 1 (campaign edit target): /Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-partner-hi-12x7-v1.png
+Image 2 (supplied logo insert): /Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/brand/money-friend-logo-campaign.png
+
+Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.
+
+For this image, replace ALL existing English campaign text with the following Hindi equivalents. Preserve the illustration and icons, but reflow text as needed for clear joined Devanagari.
+EXACT TEXT: Heading: Money Friend के साथ पार्टनर बनें
+Subheading: आपके ग्राहकों के लिए लोन और बीमा सहायता
+Identity: अजिंक्य भोइटे · कंसल्टिंग का 9+ वर्षों का अनुभव
+Loan labels: होम लोन; प्रॉपर्टी पर लोन; बैलेंस ट्रांसफर; कमर्शियल और वर्किंग कैपिटल
+Insurance labels: जीवन बीमा; स्वास्थ्य बीमा; सामान्य बीमा
+Supporting insurance line: वाहन · घर · यात्रा · बिज़नेस
+Bottom line: रेफरल पार्टनरशिप · ग्राहक सहायता
+All campaign copy must be accurate Devanagari except the Money Friend brand name, which remains in English, and9+. Retain the English lettering within the supplied logo unchanged. Wrap long text sensibly while preserving every word and matra. Retain the source single restrained property illustration and simple icons. No additional buildings or characters.
+
+FINAL EXPORT
+1200 × 700 px opaque PNG; strict 12:7. Reserve at least 56 pixels of completely white padding at the top and bottom, with all wording and logo inside the safe area. Insert the supplied logo artwork directly and proportionally rather than relying on its AI-rendered recreation. Suggested filename: moneyfriend-partner-hi-12x7-v1.png

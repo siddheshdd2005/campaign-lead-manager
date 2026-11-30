@@ -1,0 +1,2147 @@
+{
+  "version": "completed-v3-home-loan-campaigns",
+  "campaigns": {
+    "utility_home_loan": {
+      "key": "utility_home_loan",
+      "title": "Utility Home Loan",
+      "start": "home.purpose",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "utility_home_loan",
+          "meta_language": "en",
+          "body": "Hi Customer,\nYour MoneyFriend - Home Loan details are available to view.\nClick below to check.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "home.purpose"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "home_loan",
+      "utility": true,
+      "base_campaign": "home_loan"
+    },
+    "utility_personal_loan": {
+      "key": "utility_personal_loan",
+      "title": "Utility Personal Loan",
+      "start": "personal.amount",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "utility_personal_loan",
+          "meta_language": "en",
+          "body": "Hi Customer,\nYour MoneyFriend - Personal Loan details are available to view.\nClick below to check.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "personal.amount"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "personal_loan",
+      "utility": true,
+      "base_campaign": "personal_loan"
+    },
+    "utility_business_loan": {
+      "key": "utility_business_loan",
+      "title": "Utility Business Loan",
+      "start": "business.purpose",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "utility_business_loan_v2",
+          "meta_language": "en",
+          "body": "Hello,\nThe *BUSINESS LOAN* details you requested from MoneyFriend are ready.\nYou can view the details using the button below.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "business.purpose"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "business_loan",
+      "utility": true,
+      "base_campaign": "business_loan"
+    },
+    "utility_health_insurance": {
+      "key": "utility_health_insurance",
+      "title": "Utility Health Insurance",
+      "start": "health.cover",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "utility_health_insurance",
+          "meta_language": "en",
+          "body": "Hi Customer,\nYour MoneyFriend - Health Insurance details are available to view.\nClick below to check.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "health.cover"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "health_insurance",
+      "utility": true,
+      "base_campaign": "health_insurance"
+    },
+    "utility_life_insurance": {
+      "key": "utility_life_insurance",
+      "title": "Utility Life Insurance",
+      "start": "life.interest",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "utility_life_insurance_v2",
+          "meta_language": "en",
+          "body": "Hello,\nThe *LIFE INSURANCE* plan details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "life.interest"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "life_insurance",
+      "utility": true,
+      "base_campaign": "life_insurance"
+    },
+    "utility_insurance_options": {
+      "key": "utility_insurance_options",
+      "title": "Utility Insurance Options",
+      "start": "insurance.select",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "utility_insurance_options_v2",
+          "meta_language": "en",
+          "body": "Hello,\nThe *INSURANCE OPTIONS* details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "insurance.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "",
+      "utility": true,
+      "base_campaign": "insurance"
+    },
+    "utility_loan_options": {
+      "key": "utility_loan_options",
+      "title": "Utility Loan Options",
+      "start": "loans.select",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "utility_loan_options_v1",
+          "meta_language": "en",
+          "body": "Hello,\nThe *LOAN OPTIONS* details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below.",
+          "footer": "",
+          "options": [
+            {
+              "label": "Check Now",
+              "next": "loans.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "",
+      "utility": true,
+      "base_campaign": "loans"
+    },
+    "utility_agent_partnership": {
+      "key": "utility_agent_partnership",
+      "title": "Utility Real Estate Agent Partnership",
+      "start": "agent.partnership",
+      "scope": "partnerships",
+      "capture": "agent_request",
+      "opt_out_node": "agent.stop",
+      "languages": {
+        "en": {
+          "template_name": "utility_real_estate_partnership",
+          "meta_language": "en",
+          "body": "Hello, this is Ajinkya Bhoite from Money Friend.\n\nI’m following up on your enquiry about a partnership or loan and insurance support for your property buyers.\n\nTo help us understand your request, please specify the relevant service:\n\nLoan enquiries:\n• Home Loans\n• Loans Against Property (LAP)\n• Balance Transfers\n• Business Funding\n\nInsurance enquiries:\n• Life Insurance\n• Health Insurance\n• General Insurance\n\nYou can continue your partnership discussion, share details of the client requirement covered by your enquiry, or request a callback.\n\nPlease select the relevant option below.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "options": [
+            {
+              "label": "Discuss Partnership",
+              "next": "agent.partnership"
+            },
+            {
+              "label": "Help a Client",
+              "next": "agent.client"
+            },
+            {
+              "label": "Request a Call",
+              "next": "agent.callback.ack"
+            }
+          ],
+          "category": "UTILITY",
+          "header_format": "NONE"
+        }
+      },
+      "product": "agent_partnership",
+      "base_campaign": "agent_partnership",
+      "utility": true
+    },
+    "personal_loan": {
+      "key": "personal_loan",
+      "title": "Personal Loan",
+      "start": "personal.amount",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_personal_loan_intro_v1",
+          "meta_language": "en",
+          "body": "Hello! Money Friend can help you explore Personal Loan options. Would you like to know more?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-personal-loan-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Yes, I'm Interested",
+              "next": "personal.amount"
+            },
+            {
+              "label": "Check Eligibility",
+              "next": "personal.eligibility_info"
+            },
+            {
+              "label": "Talk to an Executive",
+              "next": "contact"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_personal_loan_intro_v1",
+          "meta_language": "hi",
+          "body": "नमस्ते! Money Friend से पर्सनल लोन के विकल्प जानें। क्या आप अधिक जानकारी चाहेंगे?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-personal-loan-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "personal.amount"
+            },
+            {
+              "label": "पात्रता की जानकारी",
+              "next": "personal.eligibility_info"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            }
+          ]
+        }
+      }
+    },
+    "home_loan": {
+      "key": "home_loan",
+      "title": "Home Loan",
+      "start": "home.purpose",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_home_loan_intro_v1",
+          "meta_language": "en",
+          "body": "Thinking about your own home, or transferring an existing home loan? Money Friend can help you explore your options. Shall we talk?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-home-loan-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "home.purpose"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "loan.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_home_loan_intro_v1",
+          "meta_language": "hi",
+          "body": "अपना घर खरीदने या मौजूदा होम लोन ट्रांसफर करने की सोच रहे हैं? Money Friend से विकल्प जानें। बात करें?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-home-loan-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "home.purpose"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "loan.details"
+            }
+          ]
+        }
+      }
+    },
+    "business_loan": {
+      "key": "business_loan",
+      "title": "Business Loan",
+      "start": "business.purpose",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_business_loan_intro_v1",
+          "meta_language": "en",
+          "body": "Keeping your business running or planning its next step? Explore business loan options with Money Friend. What does your business need?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-business-loan-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "business.purpose"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "loan.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_business_loan_intro_v1",
+          "meta_language": "hi",
+          "body": "बिज़नेस के रोज़मर्रा के खर्च या उसे आगे बढ़ाने के लिए फंड चाहिए? Money Friend से बिज़नेस लोन के विकल्प जानें। आपकी ज़रूरत क्या है?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-business-loan-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "business.purpose"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "loan.details"
+            }
+          ]
+        }
+      }
+    },
+    "loan_against_property": {
+      "key": "loan_against_property",
+      "title": "Loan Against Property",
+      "start": "property.type",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_loan_against_property_intro_v1",
+          "meta_language": "en",
+          "body": "Have a property and a funding requirement? Explore loan against property options with Money Friend. Our team can explain how it works.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loan-against-property-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "property.type"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "loan.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_loan_against_property_intro_v1",
+          "meta_language": "hi",
+          "body": "आपके पास प्रॉपर्टी है और फंड की ज़रूरत है? Money Friend से प्रॉपर्टी पर लोन के विकल्प जानें। हमारी टीम प्रक्रिया समझा सकती है।",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loan-against-property-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "property.type"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "loan.details"
+            }
+          ]
+        }
+      }
+    },
+    "education_loan": {
+      "key": "education_loan",
+      "title": "Education Loan",
+      "start": "education.destination",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_education_loan_intro_v1",
+          "meta_language": "en",
+          "body": "Planning higher studies in India or abroad? Explore education loan options with Money Friend, so you can plan your next chapter.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-education-loan-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "education.destination"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "loan.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_education_loan_intro_v1",
+          "meta_language": "hi",
+          "body": "भारत या विदेश में आगे की पढ़ाई की योजना है? Money Friend से एजुकेशन लोन के विकल्प जानें और अपने अगले कदम की तैयारी करें।",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-education-loan-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "education.destination"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "loan.details"
+            }
+          ]
+        }
+      }
+    },
+    "vehicle_loan": {
+      "key": "vehicle_loan",
+      "title": "Vehicle Loan",
+      "start": "vehicle.condition",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_vehicle_loan_intro_v1",
+          "meta_language": "en",
+          "body": "Have your next vehicle in mind? Whether new or used, explore vehicle loan options with Money Friend. Tell us what you are looking for.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-vehicle-loan-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "vehicle.condition"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "loan.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_vehicle_loan_intro_v1",
+          "meta_language": "hi",
+          "body": "अगला वाहन खरीदने की सोच रहे हैं—नया या पुराना? Money Friend से वाहन लोन के विकल्प जानें। बताइए, आप क्या तलाश रहे हैं?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-vehicle-loan-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "vehicle.condition"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "loan.details"
+            }
+          ]
+        }
+      }
+    },
+    "life_insurance": {
+      "key": "life_insurance",
+      "title": "Life Insurance",
+      "start": "life.interest",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_life_insurance_intro_v1",
+          "meta_language": "en",
+          "body": "Your family’s future deserves thoughtful planning. Explore life insurance options with Money Friend and understand what may suit your needs. Shall we connect?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-life-insurance-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "life.interest"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "insurance.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_life_insurance_intro_v1",
+          "meta_language": "hi",
+          "body": "परिवार के भविष्य की योजना सोच-समझकर बनाएं। Money Friend से जीवन बीमा के विकल्प जानें और अपनी ज़रूरत समझें। बात करें?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-life-insurance-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "life.interest"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "insurance.details"
+            }
+          ]
+        }
+      }
+    },
+    "health_insurance": {
+      "key": "health_insurance",
+      "title": "Health Insurance",
+      "start": "health.cover",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_health_insurance_intro_v1",
+          "meta_language": "en",
+          "body": "Looking into health cover for yourself or your family? Money Friend can help explain the options, benefits and exclusions. Want to know more?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-health-insurance-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "health.cover"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "insurance.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_health_insurance_intro_v1",
+          "meta_language": "hi",
+          "body": "अपने या परिवार के लिए स्वास्थ्य बीमा तलाश रहे हैं? Money Friend से विकल्प, लाभ और पॉलिसी में क्या शामिल नहीं है, समझें। अधिक जानना चाहेंगे?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-health-insurance-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "health.cover"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "insurance.details"
+            }
+          ]
+        }
+      }
+    },
+    "general_insurance": {
+      "key": "general_insurance",
+      "title": "General Insurance",
+      "start": "general.cover",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_general_insurance_intro_v1",
+          "meta_language": "en",
+          "body": "Different things need different kinds of cover. Explore general insurance options with Money Friend. Tell us what you would like to insure.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-general-insurance-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "general.cover"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "More details",
+              "next": "insurance.details"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_general_insurance_intro_v1",
+          "meta_language": "hi",
+          "body": "अलग-अलग ज़रूरतों के लिए अलग बीमा होता है। Money Friend से सामान्य बीमा के विकल्प जानें। बताइए, आप किसका बीमा कराना चाहते हैं?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-general-insurance-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "general.cover"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "और जानकारी",
+              "next": "insurance.details"
+            }
+          ]
+        }
+      }
+    },
+    "loans": {
+      "key": "loans",
+      "title": "All Loan Products",
+      "start": "loans.select",
+      "scope": "loans",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_loans_intro_v1",
+          "meta_language": "en",
+          "body": "A home, an education, a business—or another goal? Explore loan options with Money Friend. Choose your need, and we will take the conversation forward.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "loans.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_loans_intro_v1",
+          "meta_language": "hi",
+          "body": "घर, पढ़ाई, बिज़नेस या कोई और लक्ष्य? Money Friend से लोन के विकल्प जानें। अपनी ज़रूरत चुनें, फिर आगे बात करते हैं।",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "loans.select"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            }
+          ]
+        }
+      }
+    },
+    "insurance": {
+      "key": "insurance",
+      "title": "All Insurance Products",
+      "start": "insurance.select",
+      "scope": "insurance",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_insurance_intro_v1",
+          "meta_language": "en",
+          "body": "Not sure where to start with insurance? Explore life, health and general insurance with Money Friend. Our team can help explain your options.",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-insurance-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "insurance.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_insurance_intro_v1",
+          "meta_language": "hi",
+          "body": "बीमा की शुरुआत कहाँ से करें? Money Friend से जीवन, स्वास्थ्य और सामान्य बीमा के विकल्प जानें। हमारी टीम समझने में मदद कर सकती है।",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-insurance-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "insurance.select"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            }
+          ]
+        }
+      }
+    },
+    "loans_insurance": {
+      "key": "loans_insurance",
+      "title": "Loans and Insurance",
+      "start": "combined.select",
+      "scope": "both",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_loans_insurance_intro_v1",
+          "meta_language": "en",
+          "body": "Planning your next goal or reviewing your insurance needs? Explore loan and insurance options with Money Friend. What would you like help with?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-insurance-en-12x7-v3.png",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "combined.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_loans_insurance_intro_v1",
+          "meta_language": "hi",
+          "body": "अगले लक्ष्य की तैयारी कर रहे हैं या बीमा के विकल्प देख रहे हैं? Money Friend से लोन और बीमा की जानकारी लें। किसमें मदद चाहिए?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-insurance-hi-12x7-v3.png",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "combined.select"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            }
+          ]
+        }
+      }
+    },
+    "agent_partnership": {
+      "key": "agent_partnership",
+      "title": "Real Estate Agent Partnership",
+      "start": "agent.partnership",
+      "scope": "partnerships",
+      "capture": "agent_request",
+      "opt_out_node": "agent.stop",
+      "languages": {
+        "en": {
+          "template_name": "monyfriend_agent_partnership_intro_v1",
+          "meta_language": "en",
+          "body": "Hi! I’m Ajinkya Bhoite from Money Friend, with 9+ years in Loan & Insurance Consulting.\n\nLet’s support your property buyers with Home Loans, LAP, Balance Transfers and business funding, plus Life, Health & General Insurance.\n\nInterested in partnering or need help for a client?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-partner-en-12x7-v2.png",
+          "options": [
+            {
+              "label": "Discuss Partnership",
+              "next": "agent.partnership"
+            },
+            {
+              "label": "Help a Client",
+              "next": "agent.client"
+            },
+            {
+              "label": "Request a Call",
+              "next": "agent.callback.ack"
+            }
+          ]
+        },
+        "hi": {
+          "template_name": "monyfriend_agent_partnership_intro_v1",
+          "meta_language": "hi",
+          "body": "नमस्ते! मैं Money Friend से अजिंक्य भोइटे हूँ। लोन और इंश्योरेंस कंसल्टिंग में मेरा 9+ वर्षों का अनुभव है।\n\nआपके प्रॉपर्टी क्लाइंट्स के होम लोन, प्रॉपर्टी पर लोन, बैलेंस ट्रांसफर और बिज़नेस फंडिंग के साथ लाइफ़, हेल्थ व जनरल इंश्योरेंस में सहयोग के लिए जुड़ें।\n\nसाझेदारी पर बात करें या किसी क्लाइंट की मदद लें।",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "media_path": "assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-partner-hi-12x7-v1.png",
+          "options": [
+            {
+              "label": "साझेदारी",
+              "next": "agent.partnership"
+            },
+            {
+              "label": "क्लाइंट की मदद",
+              "next": "agent.client"
+            },
+            {
+              "label": "कॉल का अनुरोध",
+              "next": "agent.callback.ack"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "nodes": {
+    "personal.amount": {
+      "capture": "loan_amount",
+      "languages": {
+        "en": {
+          "kind": "List",
+          "body": "Loan amount required",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "Select amount",
+          "options": [
+            {
+              "label": "₹1 to 5 Lakh",
+              "next": "personal.employment"
+            },
+            {
+              "label": "₹5 to 10 Lakh",
+              "next": "personal.employment"
+            },
+            {
+              "label": "₹10 to 20 Lakh",
+              "next": "personal.employment"
+            },
+            {
+              "label": "Above ₹20 Lakh",
+              "next": "personal.employment"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "List",
+          "body": "कितनी लोन राशि चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "राशि चुनें",
+          "options": [
+            {
+              "label": "₹1 से 5 लाख",
+              "next": "personal.employment"
+            },
+            {
+              "label": "₹5 से 10 लाख",
+              "next": "personal.employment"
+            },
+            {
+              "label": "₹10 से 20 लाख",
+              "next": "personal.employment"
+            },
+            {
+              "label": "₹20 लाख से अधिक",
+              "next": "personal.employment"
+            }
+          ]
+        }
+      }
+    },
+    "personal.employment": {
+      "capture": "employment_type",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Employment type",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Salaried",
+              "next": "personal.language"
+            },
+            {
+              "label": "Self Employed",
+              "next": "personal.language"
+            },
+            {
+              "label": "Business Owner",
+              "next": "personal.language"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "आपका रोजगार प्रकार क्या है?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "नौकरी",
+              "next": "personal.language"
+            },
+            {
+              "label": "स्वरोज़गार",
+              "next": "personal.language"
+            },
+            {
+              "label": "बिज़नेस मालिक",
+              "next": "personal.language"
+            }
+          ]
+        }
+      }
+    },
+    "personal.language": {
+      "capture": "preferred_language",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Preferred language",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "English",
+              "next": "personal.next"
+            },
+            {
+              "label": "Hindi",
+              "next": "personal.next"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "किस भाषा में बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "English",
+              "next": "personal.next"
+            },
+            {
+              "label": "हिंदी",
+              "next": "personal.next"
+            }
+          ]
+        }
+      }
+    },
+    "personal.next": {
+      "capture": "contact_preference",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Next step",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Request a Call",
+              "next": "callback.ack"
+            },
+            {
+              "label": "Submit Enquiry",
+              "next": "enquiry.ack"
+            },
+            {
+              "label": "Talk to Executive",
+              "next": "chat.ack"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "आगे कैसे बढ़ना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "कॉल का अनुरोध",
+              "next": "callback.ack"
+            },
+            {
+              "label": "पूछताछ भेजें",
+              "next": "enquiry.ack"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "chat.ack"
+            }
+          ]
+        }
+      }
+    },
+    "home.purpose": {
+      "capture": "home_purpose",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "What do you need the home loan for?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Buy a home",
+              "next": "contact"
+            },
+            {
+              "label": "Transfer loan",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "होम लोन किसलिए चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "घर खरीदना",
+              "next": "contact"
+            },
+            {
+              "label": "लोन ट्रांसफर",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "business.purpose": {
+      "capture": "business_purpose",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "What would the loan support?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Working capital",
+              "next": "contact"
+            },
+            {
+              "label": "Business growth",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "लोन किस काम के लिए चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "कार्यशील पूंजी",
+              "next": "contact"
+            },
+            {
+              "label": "बिज़नेस बढ़ाना",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "property.type": {
+      "capture": "property_type",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Which property type would you like to discuss?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Residential",
+              "next": "contact"
+            },
+            {
+              "label": "Commercial",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "किस तरह की प्रॉपर्टी पर बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "रिहायशी",
+              "next": "contact"
+            },
+            {
+              "label": "व्यावसायिक",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "education.destination": {
+      "capture": "study_destination",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Where do you plan to study?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "India",
+              "next": "contact"
+            },
+            {
+              "label": "Abroad",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "कहाँ पढ़ाई करने की योजना है?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "भारत",
+              "next": "contact"
+            },
+            {
+              "label": "विदेश",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "vehicle.condition": {
+      "capture": "vehicle_condition",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Is the vehicle new or used?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "New vehicle",
+              "next": "contact"
+            },
+            {
+              "label": "Used vehicle",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "वाहन नया है या पुराना?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "नया वाहन",
+              "next": "contact"
+            },
+            {
+              "label": "पुराना वाहन",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "life.interest": {
+      "capture": "life_cover",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "What would you like to explore?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Term cover",
+              "next": "contact"
+            },
+            {
+              "label": "Other life plans",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "किस बारे में जानकारी चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "टर्म बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "अन्य जीवन बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "health.cover": {
+      "capture": "health_cover",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Who needs the cover?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Individual",
+              "next": "contact"
+            },
+            {
+              "label": "Family",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "बीमा किसके लिए चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "एक व्यक्ति",
+              "next": "contact"
+            },
+            {
+              "label": "परिवार",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "general.cover": {
+      "capture": "general_cover",
+      "languages": {
+        "en": {
+          "kind": "List",
+          "body": "Which insurance would you like to discuss?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "Select cover",
+          "options": [
+            {
+              "label": "Vehicle cover",
+              "next": "contact"
+            },
+            {
+              "label": "Home cover",
+              "next": "contact"
+            },
+            {
+              "label": "Travel cover",
+              "next": "contact"
+            },
+            {
+              "label": "Business cover",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "List",
+          "body": "किस बीमा पर बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "बीमा चुनें",
+          "options": [
+            {
+              "label": "वाहन बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "घर का बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "यात्रा बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "बिज़नेस बीमा",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "loans.select": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "List",
+          "body": "Which loan would you like to discuss?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "Select loan",
+          "options": [
+            {
+              "label": "Personal Loan",
+              "next": "personal.amount"
+            },
+            {
+              "label": "Home Loan",
+              "next": "home.purpose"
+            },
+            {
+              "label": "Business Loan",
+              "next": "business.purpose"
+            },
+            {
+              "label": "Loan Against Property",
+              "next": "property.type"
+            },
+            {
+              "label": "Education Loan",
+              "next": "education.destination"
+            },
+            {
+              "label": "Vehicle Loan",
+              "next": "vehicle.condition"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "List",
+          "body": "किस लोन पर बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "लोन चुनें",
+          "options": [
+            {
+              "label": "पर्सनल लोन",
+              "next": "personal.amount"
+            },
+            {
+              "label": "होम लोन",
+              "next": "home.purpose"
+            },
+            {
+              "label": "बिज़नेस लोन",
+              "next": "business.purpose"
+            },
+            {
+              "label": "प्रॉपर्टी पर लोन",
+              "next": "property.type"
+            },
+            {
+              "label": "एजुकेशन लोन",
+              "next": "education.destination"
+            },
+            {
+              "label": "वाहन लोन",
+              "next": "vehicle.condition"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "insurance.select": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "List",
+          "body": "Which insurance would you like to discuss?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "Select insurance",
+          "options": [
+            {
+              "label": "Life Insurance",
+              "next": "life.interest"
+            },
+            {
+              "label": "Health Insurance",
+              "next": "health.cover"
+            },
+            {
+              "label": "General Insurance",
+              "next": "general.cover"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "List",
+          "body": "किस बीमा पर बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "बीमा चुनें",
+          "options": [
+            {
+              "label": "जीवन बीमा",
+              "next": "life.interest"
+            },
+            {
+              "label": "स्वास्थ्य बीमा",
+              "next": "health.cover"
+            },
+            {
+              "label": "सामान्य बीमा",
+              "next": "general.cover"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "combined.select": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "What would you like help with?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Loans",
+              "next": "loans.select"
+            },
+            {
+              "label": "Insurance",
+              "next": "insurance.select"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "आपको किस बारे में मदद चाहिए?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "लोन",
+              "next": "loans.select"
+            },
+            {
+              "label": "बीमा",
+              "next": "insurance.select"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "personal.eligibility_info": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Eligibility depends on the lender’s assessment. Would you like to discuss your requirement?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Continue",
+              "next": "personal.amount"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "पात्रता ऋणदाता की जाँच पर निर्भर है। अपनी ज़रूरत पर बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "आगे बढ़ें",
+              "next": "personal.amount"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "loan.details": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Our team can discuss your requirement and available loan options. Terms depend on the lender’s assessment.",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "$product_start"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "हमारी टीम आपकी ज़रूरत और लोन विकल्पों पर बात कर सकती है। शर्तें ऋणदाता की जाँच पर निर्भर हैं।",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "$product_start"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "insurance.details": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Our team can explain insurance options. Cover, premiums and exclusions depend on the insurer and policy.",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Interested",
+              "next": "$product_start"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "हमारी टीम बीमा विकल्प समझा सकती है। कवर, प्रीमियम और सीमाएँ बीमा कंपनी और पॉलिसी पर निर्भर हैं।",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "रुचि है",
+              "next": "$product_start"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "contact": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "How would you like our team to help?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Call me",
+              "next": "callback.ack"
+            },
+            {
+              "label": "Chat here",
+              "next": "chat.ack"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "हमारी टीम कैसे मदद करे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "मुझे कॉल करें",
+              "next": "callback.ack"
+            },
+            {
+              "label": "यहीं बात करें",
+              "next": "chat.ack"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "callback.ack": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks. Your callback request is with our team. We will confirm the time.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद। आपकी कॉल की रिक्वेस्ट टीम को मिल गई है। टीम समय की पुष्टि करेगी।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "chat.ack": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks. Your enquiry is with our team. You can share your question here.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद। आपकी पूछताछ टीम को मिल गई है। आप अपना सवाल यहीं लिख सकते हैं।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "enquiry.ack": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks. Your enquiry has been recorded and sent to our team.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद। आपकी पूछताछ दर्ज करके हमारी टीम को भेज दी गई है।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "stop": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Done. Promotional WhatsApp messages from Mony Friend are stopped.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "ठीक है। Mony Friend के प्रचार वाले WhatsApp संदेश बंद कर दिए गए हैं।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "help": {
+      "capture": "",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Would you like to continue or speak to our team?",
+          "footer": "Reply STOP to stop or TEAM for our team.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Continue",
+              "next": "$resume"
+            },
+            {
+              "label": "Talk to team",
+              "next": "contact"
+            },
+            {
+              "label": "Stop",
+              "next": "stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "आगे बढ़ना चाहेंगे या टीम से बात करना चाहेंगे?",
+          "footer": "बंद करने के लिए STOP, टीम से बात के लिए TEAM लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "आगे बढ़ें",
+              "next": "$resume"
+            },
+            {
+              "label": "टीम से बात",
+              "next": "contact"
+            },
+            {
+              "label": "बंद करें",
+              "next": "stop"
+            }
+          ]
+        }
+      }
+    },
+    "agent.partnership": {
+      "capture": "partnership_contact_preference",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Thanks for your interest! How would you like to discuss our referral partnership?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Call Me",
+              "next": "agent.partnership.callback.ack"
+            },
+            {
+              "label": "Chat Here",
+              "next": "agent.partnership.chat.ack"
+            },
+            {
+              "label": "Stop",
+              "next": "agent.stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "रुचि दिखाने के लिए धन्यवाद! हमारी रेफरल साझेदारी पर कैसे बात करना चाहेंगे?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "मुझे कॉल करें",
+              "next": "agent.partnership.callback.ack"
+            },
+            {
+              "label": "यहीं बात करें",
+              "next": "agent.partnership.chat.ack"
+            },
+            {
+              "label": "बंद करें",
+              "next": "agent.stop"
+            }
+          ]
+        }
+      }
+    },
+    "agent.client": {
+      "capture": "referral_category",
+      "languages": {
+        "en": {
+          "kind": "Reply buttons",
+          "body": "Happy to help! What does your client need assistance with?",
+          "footer": "Reply STOP to stop promotional messages.",
+          "list_button": "",
+          "options": [
+            {
+              "label": "Loan",
+              "next": "agent.client.ack"
+            },
+            {
+              "label": "Insurance",
+              "next": "agent.client.ack"
+            },
+            {
+              "label": "Stop",
+              "next": "agent.stop"
+            }
+          ]
+        },
+        "hi": {
+          "kind": "Reply buttons",
+          "body": "मदद करके खुशी होगी! आपके क्लाइंट को किसमें मदद चाहिए?",
+          "footer": "प्रचार संदेश बंद करने के लिए STOP लिखें।",
+          "list_button": "",
+          "options": [
+            {
+              "label": "लोन",
+              "next": "agent.client.ack"
+            },
+            {
+              "label": "बीमा",
+              "next": "agent.client.ack"
+            },
+            {
+              "label": "बंद करें",
+              "next": "agent.stop"
+            }
+          ]
+        }
+      }
+    },
+    "agent.partnership.callback.ack": {
+      "capture": "",
+      "handover": "telephone",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks! Our team will coordinate a callback on this number to discuss the partnership.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद! साझेदारी पर बात करने के लिए हमारी टीम इस नंबर पर कॉल का समय तय करेगी।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "agent.partnership.chat.ack": {
+      "capture": "",
+      "handover": "chat",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks! Our team will connect with you here to discuss the partnership.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद! साझेदारी पर बात करने के लिए हमारी टीम यहीं आपसे जुड़ेगी।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "agent.client.ack": {
+      "capture": "",
+      "handover": "chat",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks! Our team will connect with you here to understand your client’s requirement.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद! आपके क्लाइंट की ज़रूरत समझने के लिए हमारी टीम यहीं आपसे जुड़ेगी।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "agent.callback.ack": {
+      "capture": "",
+      "handover": "telephone",
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "Thanks! Our team will coordinate a callback on this number.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "धन्यवाद! हमारी टीम इस नंबर पर कॉल का समय तय करेगी।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    },
+    "agent.stop": {
+      "capture": "",
+      "opt_out": true,
+      "languages": {
+        "en": {
+          "kind": "Text",
+          "body": "You’ve been unsubscribed from promotional messages.",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        },
+        "hi": {
+          "kind": "Text",
+          "body": "आपके लिए प्रचार संदेश बंद कर दिए गए हैं।",
+          "footer": "",
+          "list_button": "",
+          "options": []
+        }
+      }
+    }
+  },
+  "product_start": {
+    "personal_loan": "personal.amount",
+    "home_loan": "home.purpose",
+    "business_loan": "business.purpose",
+    "loan_against_property": "property.type",
+    "education_loan": "education.destination",
+    "vehicle_loan": "vehicle.condition",
+    "life_insurance": "life.interest",
+    "health_insurance": "health.cover",
+    "general_insurance": "general.cover",
+    "agent_partnership": "agent.partnership"
+  },
+  "selection_products": {
+    "loans.select": [
+      "personal_loan",
+      "home_loan",
+      "business_loan",
+      "loan_against_property",
+      "education_loan",
+      "vehicle_loan"
+    ],
+    "insurance.select": [
+      "life_insurance",
+      "health_insurance",
+      "general_insurance"
+    ]
+  },
+  "content_hash": "3735f4a06a262dfc44aeed1aa15e4c44a42dd8e9fcbb5d5907ed6f0130496c4e"
+}

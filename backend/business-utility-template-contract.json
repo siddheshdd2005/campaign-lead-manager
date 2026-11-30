@@ -1,0 +1,28 @@
+[
+  {
+    "name": "utility_business_loan_v2",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello,\nThe *BUSINESS LOAN* details you requested from MoneyFriend are ready.\nYou can view the details using the button below."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1164079652816634"
+  }
+]

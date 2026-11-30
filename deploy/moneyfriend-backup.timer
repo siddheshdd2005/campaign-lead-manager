@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily Money Friend backup
+[Timer]
+OnCalendar=*-*-* 02:00:00 Asia/Kolkata
+Persistent=true
+Unit=moneyfriend-backup.service
+[Install]
+WantedBy=timers.target

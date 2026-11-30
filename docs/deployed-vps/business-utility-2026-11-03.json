@@ -1,0 +1,14 @@
+{
+  "image": "moneyfriend-prod-app:business-utility-20261103T133230Z",
+  "health": "ok",
+  "change": "separate English Utility Business Loan with existing Business Loan follow-up flow",
+  "unrelated_template_bindings_unchanged": 32,
+  "business_template_approved": true,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_imports_and_names_unchanged": true,
+  "public_dashboard_build_verified": true,
+  "vps_regression_tests_passed": 90
+}

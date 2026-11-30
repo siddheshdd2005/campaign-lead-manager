@@ -1,0 +1,15 @@
+{
+  "image": "moneyfriend-prod-app:partnership-utility-20261104T072028Z",
+  "health": "ok",
+  "change": "separate English Utility Real Estate Agent Partnership with existing Real Estate Agent Partnership follow-up flow",
+  "unrelated_template_bindings_unchanged": 33,
+  "partnership_template_status": "APPROVED",
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_imports_and_names_unchanged": true,
+  "local_tests_passed": 1033,
+  "vps_focused_tests_passed": 99,
+  "public_dashboard_verified": true
+}

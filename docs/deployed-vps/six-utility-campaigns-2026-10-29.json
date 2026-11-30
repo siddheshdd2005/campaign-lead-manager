@@ -1,0 +1,17 @@
+{
+  "image": "moneyfriend-prod-app:six-utilities-20261029T061850Z",
+  "health": "ok",
+  "change": "six English utility campaigns with no headers, first in list, shared existing follow-up flows",
+  "utility_templates_approved": 6,
+  "total_bindings": 32,
+  "unrelated_template_bindings_unchanged": 26,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_imports_and_names_unchanged": true,
+  "public_dashboard_verified": true,
+  "utility_media_routes_verified": true,
+  "local_test_cases_validated": 1000,
+  "vps_focused_tests_passed": 113
+}

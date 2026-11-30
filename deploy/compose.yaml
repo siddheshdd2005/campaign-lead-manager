@@ -1,0 +1,53 @@
+name: moneyfriend-prod
+x-app: &app
+  image: moneyfriend-prod-app:customer-search-20261106T054448Z
+  build:
+    context: ..
+    dockerfile: Dockerfile
+  env_file:
+    - /opt/moneyfriend/secrets/app.env
+  user: "10001:10001"
+  read_only: true
+  init: true
+  restart: unless-stopped
+  security_opt:
+    - no-new-privileges:true
+  cap_drop:
+    - ALL
+  volumes:
+    - /opt/moneyfriend/data:/app/data
+  tmpfs:
+    - /tmp:size=64m,mode=1777
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "3"
+  cpus: 1.0
+  mem_limit: 768m
+  pids_limit: 128
+services:
+  api:
+    <<: *app
+    ports:
+      - "127.0.0.1:18001:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5).read()"]
+      interval: 15s
+      timeout: 8s
+      retries: 3
+      start_period: 30s
+  worker:
+    <<: *app
+    command: ["python", "-m", "backend.app.worker"]
+    environment:
+      WORKER_HEARTBEAT_PATH: /app/data/worker-heartbeat
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,time; assert time.time()-os.stat('/app/data/worker-heartbeat').st_mtime < 90"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s

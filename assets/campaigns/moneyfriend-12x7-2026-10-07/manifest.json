@@ -1,0 +1,1000 @@
+{
+  "created": "2026-10-07",
+  "generation_mode": "Built-in image_gen",
+  "count": 26,
+  "languages": {
+    "English": 13,
+    "Hindi": 13
+  },
+  "final_size": {
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7"
+  },
+  "brand_source": {
+    "source": "/Users/siddheshdeshmukh/Downloads/WhatsApp Image 2026-10-06 at 12.34.54.jpeg",
+    "source_sha256": "c8a6e8db8c331ff7805387023114924b2301b90cafa366bbd36acbf834685b02",
+    "logo": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/brand/money-friend-logo-campaign.png",
+    "outer_whitespace_crop": {
+      "left": 64,
+      "top": 456,
+      "width": 1136,
+      "height": 616
+    },
+    "artwork_pixels_unchanged": true
+  },
+  "images": [
+    {
+      "index": 0,
+      "campaign": "Personal Loan",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-personal-loan-en-12x7-v2.png",
+      "filename": "moneyfriend-personal-loan-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Personal Loan'.\nExact supporting line: 'For your personal goals'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-c86951fe-9c8e-4ce6-8af6-7af6108b2029.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-personal-loan-en-12x7-v3.png",
+      "verification": {
+        "index": 0,
+        "campaign": "Personal Loan",
+        "language": "English",
+        "filename": "moneyfriend-personal-loan-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-personal-loan-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 798840,
+        "sha256": "241f794b05b1df8a1326083b4ecf8276a974e2bed5004680052ec5539f9539bf"
+      }
+    },
+    {
+      "index": 1,
+      "campaign": "Personal Loan",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-personal-loan-hi-12x7-v2.png",
+      "filename": "moneyfriend-personal-loan-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'पर्सनल लोन'.\nExact supporting line: 'आपकी निजी ज़रूरतों के लिए'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-46909509-f3d5-4b44-95d6-2932e0de359d.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-personal-loan-hi-12x7-v3.png",
+      "verification": {
+        "index": 1,
+        "campaign": "Personal Loan",
+        "language": "Hindi",
+        "filename": "moneyfriend-personal-loan-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-personal-loan-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 789159,
+        "sha256": "a443a25f9a711e4dd70546b1710341263ccb1141f4a8a00ae6367be88d00de07"
+      }
+    },
+    {
+      "index": 2,
+      "campaign": "Home Loan",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-home-loan-en-12x7-v2.png",
+      "filename": "moneyfriend-home-loan-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Home Loan'.\nExact supporting line: 'Explore your next home'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-93077923-a5ca-4355-8a79-256e494c27d7.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-home-loan-en-12x7-v3.png",
+      "verification": {
+        "index": 2,
+        "campaign": "Home Loan",
+        "language": "English",
+        "filename": "moneyfriend-home-loan-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-home-loan-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 1040664,
+        "sha256": "f7dff4196b14c15ff66a394549452bd7da349930416923b0c4996803f993e5b3"
+      }
+    },
+    {
+      "index": 3,
+      "campaign": "Home Loan",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-home-loan-hi-12x7-v2.png",
+      "filename": "moneyfriend-home-loan-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'होम लोन'.\nExact supporting line: 'अपने घर की ओर अगला कदम'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-d7a60cae-a3fd-468e-aeb5-b122c829b4cb.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-home-loan-hi-12x7-v3.png",
+      "verification": {
+        "index": 3,
+        "campaign": "Home Loan",
+        "language": "Hindi",
+        "filename": "moneyfriend-home-loan-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-home-loan-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 958167,
+        "sha256": "be778f36025d9c29dff403f6a630880fd13132009de96f3f95f8a8ce01daf70c"
+      }
+    },
+    {
+      "index": 4,
+      "brand_clear_width": 326,
+      "campaign": "Business Loan",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-business-loan-en-12x7-v2.png",
+      "filename": "moneyfriend-business-loan-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Business Loan'.\nExact supporting line: 'Options for your business needs'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-ee6ee077-936a-40cf-8fc6-621bc1ed6818.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-business-loan-en-12x7-v3.png",
+      "verification": {
+        "index": 4,
+        "campaign": "Business Loan",
+        "language": "English",
+        "filename": "moneyfriend-business-loan-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-business-loan-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 1047227,
+        "sha256": "150ff1c65fe09df8031acd08226307fbbe10581594b134f671f99b4fb11b2365"
+      }
+    },
+    {
+      "index": 5,
+      "campaign": "Business Loan",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-business-loan-hi-12x7-v2.png",
+      "filename": "moneyfriend-business-loan-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'बिज़नेस लोन'.\nExact supporting line: 'आपके बिज़नेस की ज़रूरतों के लिए'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-c2c20ce0-2aec-4c71-832c-d4d0882f82b3.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-business-loan-hi-12x7-v3.png",
+      "verification": {
+        "index": 5,
+        "campaign": "Business Loan",
+        "language": "Hindi",
+        "filename": "moneyfriend-business-loan-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-business-loan-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 1031472,
+        "sha256": "9b7206be20f6a36575e830c90b49282216193df0881a4949037be4d3072e9760"
+      }
+    },
+    {
+      "index": 6,
+      "brand_clear_width": 310,
+      "brand_clear_height": 215,
+      "campaign": "Loan Against Property",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-loan-against-property-en-12x7-v2.png",
+      "filename": "moneyfriend-loan-against-property-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Loan Against Property'.\nExact supporting line: 'Explore funding against your property'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-76db3413-35df-4309-b538-1416c1e05fe3.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loan-against-property-en-12x7-v3.png",
+      "verification": {
+        "index": 6,
+        "campaign": "Loan Against Property",
+        "language": "English",
+        "filename": "moneyfriend-loan-against-property-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loan-against-property-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 992316,
+        "sha256": "d8f283c2119e741cddb6dda462594719eb14f15e531dd7ef30bb1e4222e1aff8"
+      }
+    },
+    {
+      "index": 7,
+      "campaign": "Loan Against Property",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-loan-against-property-hi-12x7-v2.png",
+      "filename": "moneyfriend-loan-against-property-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'प्रॉपर्टी पर लोन'.\nExact supporting line: 'अपनी प्रॉपर्टी पर लोन विकल्प जानें'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-4bf81f19-9ba6-4e59-894b-2f4e11d09f79.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loan-against-property-hi-12x7-v3.png",
+      "verification": {
+        "index": 7,
+        "campaign": "Loan Against Property",
+        "language": "Hindi",
+        "filename": "moneyfriend-loan-against-property-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loan-against-property-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 999618,
+        "sha256": "12999316fff4e28eb769f7b74bb1d0900847d0788bd46fa355a87f611995026f"
+      }
+    },
+    {
+      "index": 8,
+      "campaign": "Education Loan",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-education-loan-en-12x7-v2.png",
+      "filename": "moneyfriend-education-loan-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Education Loan'.\nExact supporting line: 'Plan your next chapter'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-077d0947-30b0-47a7-8f25-3334a4a303ef.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-education-loan-en-12x7-v3.png",
+      "verification": {
+        "index": 8,
+        "campaign": "Education Loan",
+        "language": "English",
+        "filename": "moneyfriend-education-loan-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-education-loan-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 758171,
+        "sha256": "e8cdb92ee56406c011f6354bc172f403dede060884bdf67b29ca4b033ed15636"
+      }
+    },
+    {
+      "index": 9,
+      "campaign": "Education Loan",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-education-loan-hi-12x7-v2.png",
+      "filename": "moneyfriend-education-loan-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'एजुकेशन लोन'.\nExact supporting line: 'आगे की पढ़ाई की तैयारी करें'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-5d020f48-eb32-4fe2-bb63-fa4d4298d1cc.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-education-loan-hi-12x7-v3.png",
+      "verification": {
+        "index": 9,
+        "campaign": "Education Loan",
+        "language": "Hindi",
+        "filename": "moneyfriend-education-loan-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-education-loan-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 848383,
+        "sha256": "c8737d5d94ba75ff4f9a91ba910c5315f5bda4c81deb5ae417c4f8d2e26d1657"
+      }
+    },
+    {
+      "index": 10,
+      "campaign": "Vehicle Loan",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-vehicle-loan-en-12x7-v2.png",
+      "filename": "moneyfriend-vehicle-loan-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Vehicle Loan'.\nExact supporting line: 'Explore your next vehicle'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-b47d5891-d668-4b2f-9de6-f624ee879c3c.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-vehicle-loan-en-12x7-v3.png",
+      "verification": {
+        "index": 10,
+        "campaign": "Vehicle Loan",
+        "language": "English",
+        "filename": "moneyfriend-vehicle-loan-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-vehicle-loan-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 939470,
+        "sha256": "38d6aa8e4acd3065a07c8298dc73a87f67970d35e758030b7b9b432222d24e2b"
+      }
+    },
+    {
+      "index": 11,
+      "campaign": "Vehicle Loan",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-vehicle-loan-hi-12x7-v2.png",
+      "filename": "moneyfriend-vehicle-loan-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'वाहन लोन'.\nExact supporting line: 'अपने अगले वाहन के विकल्प जानें'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-323158b0-a9a5-47e3-80c2-7e0362797a71.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-vehicle-loan-hi-12x7-v3.png",
+      "verification": {
+        "index": 11,
+        "campaign": "Vehicle Loan",
+        "language": "Hindi",
+        "filename": "moneyfriend-vehicle-loan-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-vehicle-loan-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 934587,
+        "sha256": "e7803de806c347a9058dbd503e1c62e26a7373aa6eb1aaee375d9ae46478fc58"
+      }
+    },
+    {
+      "index": 12,
+      "campaign": "Life Insurance",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-life-insurance-en-12x7-v2.png",
+      "filename": "moneyfriend-life-insurance-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Life Insurance'.\nExact supporting line: 'Plan for your family’s future'.\nExact footer: 'Cover and terms depend on the policy.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-2dc3375a-0995-4289-9402-3f20fdec18b6.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-life-insurance-en-12x7-v3.png",
+      "verification": {
+        "index": 12,
+        "campaign": "Life Insurance",
+        "language": "English",
+        "filename": "moneyfriend-life-insurance-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-life-insurance-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 879860,
+        "sha256": "b3b430a560f35ede40f09bc973352b3a4ce1635b47cb65dad24162938b8cd4f6"
+      }
+    },
+    {
+      "index": 13,
+      "campaign": "Life Insurance",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-life-insurance-hi-12x7-v2.png",
+      "filename": "moneyfriend-life-insurance-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'जीवन बीमा'.\nExact supporting line: 'परिवार के भविष्य की तैयारी करें'.\nExact footer: 'कवर और शर्तें पॉलिसी पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-86a720c9-af1f-46ac-813f-cfd11951fb83.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-life-insurance-hi-12x7-v3.png",
+      "verification": {
+        "index": 13,
+        "campaign": "Life Insurance",
+        "language": "Hindi",
+        "filename": "moneyfriend-life-insurance-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-life-insurance-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 861466,
+        "sha256": "a8906a38fa4c6be37c53f0db7e4f40879efe37edd20db28d9c6ed52d8487bb41"
+      }
+    },
+    {
+      "index": 14,
+      "campaign": "Health Insurance",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-health-insurance-en-12x7-v2.png",
+      "filename": "moneyfriend-health-insurance-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'Health Insurance'.\nExact supporting line: 'Explore cover for you and your family'.\nExact footer: 'Cover and terms depend on the policy.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-45f3243a-caa3-4f97-b5a9-f0982bb36d9f.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-health-insurance-en-12x7-v3.png",
+      "verification": {
+        "index": 14,
+        "campaign": "Health Insurance",
+        "language": "English",
+        "filename": "moneyfriend-health-insurance-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-health-insurance-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 761473,
+        "sha256": "c930ec73d5a7c0df961b027f4bd86895e58c0243e85b4896929579764560394b"
+      },
+      "brand_clear_width": 306
+    },
+    {
+      "index": 15,
+      "campaign": "Health Insurance",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-health-insurance-hi-12x7-v2.png",
+      "filename": "moneyfriend-health-insurance-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'स्वास्थ्य बीमा'.\nExact supporting line: 'अपने और परिवार के लिए बीमा विकल्प जानें'.\nExact footer: 'कवर और शर्तें पॉलिसी पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-6b30671b-8c14-4671-8341-6077a85bb225.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-health-insurance-hi-12x7-v3.png",
+      "verification": {
+        "index": 15,
+        "campaign": "Health Insurance",
+        "language": "Hindi",
+        "filename": "moneyfriend-health-insurance-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-health-insurance-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 836471,
+        "sha256": "3b542507d09119bb67c72a5cce0de68feb55a0f7850066dbe0a495643adf34de"
+      }
+    },
+    {
+      "index": 16,
+      "campaign": "General Insurance",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-general-insurance-en-12x7-v2.png",
+      "filename": "moneyfriend-general-insurance-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'General Insurance'.\nExact supporting line: 'Explore cover for what matters'.\nExact footer: 'Cover and terms depend on the policy.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-ff201f77-2e98-42cc-839b-5d459c1e9a78.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-general-insurance-en-12x7-v3.png",
+      "verification": {
+        "index": 16,
+        "campaign": "General Insurance",
+        "language": "English",
+        "filename": "moneyfriend-general-insurance-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-general-insurance-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 734524,
+        "sha256": "ec3b0357e99485d48e828dcef1f214d45073ff61383fc678667a980367062e10"
+      }
+    },
+    {
+      "index": 17,
+      "campaign": "General Insurance",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-general-insurance-hi-12x7-v2.png",
+      "filename": "moneyfriend-general-insurance-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'सामान्य बीमा'.\nExact supporting line: 'अपनी ज़रूरत के अनुसार बीमा विकल्प जानें'.\nExact footer: 'कवर और शर्तें पॉलिसी पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-68d7f11f-236c-4f55-a891-adabbb9f48d8.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-general-insurance-hi-12x7-v3.png",
+      "verification": {
+        "index": 17,
+        "campaign": "General Insurance",
+        "language": "Hindi",
+        "filename": "moneyfriend-general-insurance-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-general-insurance-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 677421,
+        "sha256": "906831c4e896cbe036b2eb9b72088cdf77a1d7925ab73405257e77ebff12a7be"
+      }
+    },
+    {
+      "index": 18,
+      "campaign": "All Loan Products",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/moneyfriend-loans-en-12x7-v2.png",
+      "filename": "moneyfriend-loans-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'LOAN OPTIONS'.\nExact six card labels, in this order: 'Personal Loan'; 'Home Loan'; 'Business Loan'; 'Loan Against Property'; 'Education Loan'; 'Vehicle Loan'.\nExact footer: 'Terms subject to lender assessment.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-1330be7e-3abd-464c-b779-a11f99045319.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-en-12x7-v3.png",
+      "verification": {
+        "index": 18,
+        "campaign": "All Loan Products",
+        "language": "English",
+        "filename": "moneyfriend-loans-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 709510,
+        "sha256": "9ce24402f4816248c21e55f1f414a79e8733f95ef58bef5c8514299461c23ba1"
+      },
+      "brand_clear_width": 306
+    },
+    {
+      "index": 19,
+      "campaign": "All Loan Products",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-loans-hi-12x7-v2.png",
+      "filename": "moneyfriend-loans-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'लोन विकल्प'.\nExact six card labels, in this order: 'पर्सनल लोन'; 'होम लोन'; 'बिज़नेस लोन'; 'प्रॉपर्टी पर लोन'; 'एजुकेशन लोन'; 'वाहन लोन'.\nExact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-1670e695-ed99-4bed-bbe6-dd73ff7f6ac4.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-hi-12x7-v3.png",
+      "verification": {
+        "index": 19,
+        "campaign": "All Loan Products",
+        "language": "Hindi",
+        "filename": "moneyfriend-loans-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 674552,
+        "sha256": "5aa224570801337b2d7c851f99f79e015f9a11cc17cfc5feced215a1d914e597"
+      }
+    },
+    {
+      "index": 20,
+      "campaign": "All Insurance Products",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-insurance-en-12x7-v2.png",
+      "filename": "moneyfriend-insurance-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'INSURANCE OPTIONS'.\nExact three category labels, in this order: 'Life Insurance'; 'Health Insurance'; 'General Insurance'.\nExact footer: 'Cover and terms depend on the policy.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-eaedc5a8-2b34-4a4a-8455-f270ea560d0b.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-insurance-en-12x7-v3.png",
+      "verification": {
+        "index": 20,
+        "campaign": "All Insurance Products",
+        "language": "English",
+        "filename": "moneyfriend-insurance-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-insurance-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 860744,
+        "sha256": "3bcf27e8051910856da9bbe30908c61fda198162303437246126a2771170a915"
+      },
+      "brand_clear_width": 306
+    },
+    {
+      "index": 21,
+      "campaign": "All Insurance Products",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-insurance-hi-12x7-v2.png",
+      "filename": "moneyfriend-insurance-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'बीमा विकल्प'.\nExact three category labels, in this order: 'जीवन बीमा'; 'स्वास्थ्य बीमा'; 'सामान्य बीमा'.\nExact footer: 'कवर और शर्तें पॉलिसी पर निर्भर हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-75f96dfb-42aa-44a8-9563-6bffd6c8d20f.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-insurance-hi-12x7-v3.png",
+      "verification": {
+        "index": 21,
+        "campaign": "All Insurance Products",
+        "language": "Hindi",
+        "filename": "moneyfriend-insurance-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-insurance-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 844337,
+        "sha256": "f089f237c3ab90b200d6b8fdc19c2c08d51b3c8aebd41e0904ac72c2bdac6396"
+      }
+    },
+    {
+      "index": 22,
+      "campaign": "Loans and Insurance",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/English/monyfriend-loans-insurance-en-12x7-v2.png",
+      "filename": "moneyfriend-loans-insurance-en-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'LOANS & INSURANCE'.\nExact loan section heading: 'LOAN OPTIONS'. Exact loan labels, in order: 'Personal Loan'; 'Home Loan'; 'Business Loan'; 'Loan Against Property'; 'Education Loan'; 'Vehicle Loan'.\nExact insurance section heading: 'INSURANCE OPTIONS'. Exact insurance labels, in order: 'Life Insurance'; 'Health Insurance'; 'General Insurance'.\nExact footer: 'Loan terms and insurance policy conditions apply.'.\nAll newly added text must be English. Use a clean, highly readable sans-serif font. Render the quoted wording verbatim; do not add, paraphrase or misspell any text.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-cd39c717-3d9c-44cb-a157-378eaa8c6e1c.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-insurance-en-12x7-v3.png",
+      "verification": {
+        "index": 22,
+        "campaign": "Loans and Insurance",
+        "language": "English",
+        "filename": "moneyfriend-loans-insurance-en-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-insurance-en-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 796127,
+        "sha256": "53bdc8bbae19c46e5d11674a6c49822816440e841c32323d788c1ee1d4ef3d78"
+      },
+      "brand_clear_width": 284,
+      "brand_clear_height": 196
+    },
+    {
+      "index": 23,
+      "campaign": "Loans and Insurance",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/Mony-Friend-24-Campaign-Images-12x7/Hindi/monyfriend-loans-insurance-hi-12x7-v2.png",
+      "filename": "moneyfriend-loans-insurance-hi-12x7-v3.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT DISPLAY TEXT\nExact headline: 'लोन और बीमा'.\nExact loan section heading: 'लोन विकल्प'. Exact loan labels, in order: 'पर्सनल लोन'; 'होम लोन'; 'बिज़नेस लोन'; 'प्रॉपर्टी पर लोन'; 'एजुकेशन लोन'; 'वाहन लोन'.\nExact insurance section heading: 'बीमा विकल्प'. Exact insurance labels, in order: 'जीवन बीमा'; 'स्वास्थ्य बीमा'; 'सामान्य बीमा'.\nExact footer: 'लोन और बीमा पॉलिसी की शर्तें लागू हैं।'.\nAll newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.\n\n",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-885735da-9b2f-476b-8bd3-62b43ae345ca.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-insurance-hi-12x7-v3.png",
+      "verification": {
+        "index": 23,
+        "campaign": "Loans and Insurance",
+        "language": "Hindi",
+        "filename": "moneyfriend-loans-insurance-hi-12x7-v3.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-insurance-hi-12x7-v3.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 881692,
+        "sha256": "e24a9f42d18d0859f631c029c51e79c8728ffa90156c02d32a420c349e75f4d6"
+      }
+    },
+    {
+      "index": 24,
+      "campaign": "Partner with Money Friend",
+      "language": "English",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/partnership-2026-10-05/monyfriend-partner-en-12x7-v1.png",
+      "filename": "moneyfriend-partner-en-12x7-v2.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nEXACT TEXT: Heading: Partner with Money Friend\nSubheading: Loan & Insurance Support for Your Clients\nIdentity: Ajinkya Bhoite · 9+ Years of Consulting Experience\nLoan labels: Home Loans; Loan Against Property; Balance Transfers; Commercial & Working Capital\nInsurance labels: Life Insurance; Health Insurance; General Insurance\nSupporting insurance line: Motor · Home · Travel · Business\nBottom line: Referral Partnerships · Client Assistance",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-ab15e6cd-7a36-417c-ab1a-256ba530a0a8.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-partner-en-12x7-v2.png",
+      "verification": {
+        "index": 24,
+        "campaign": "Partner with Money Friend",
+        "language": "English",
+        "filename": "moneyfriend-partner-en-12x7-v2.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-partner-en-12x7-v2.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 764910,
+        "sha256": "1a551c42fb4db2442678ffadc9882992bba38dd05b048505ba994ed98f59ad29"
+      },
+      "brand_clear_width": 290
+    },
+    {
+      "index": 25,
+      "campaign": "Partner with Money Friend",
+      "language": "Hindi",
+      "source_image": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/partnership-2026-10-05/monyfriend-partner-en-12x7-v1.png",
+      "filename": "moneyfriend-partner-hi-12x7-v1.png",
+      "prompt": "Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.\n\nFor this image, replace ALL existing English campaign text with the following Hindi equivalents. Preserve the illustration and icons, but reflow text as needed for clear joined Devanagari.\nEXACT TEXT: Heading: Money Friend के साथ पार्टनर बनें\nSubheading: आपके ग्राहकों के लिए लोन और बीमा सहायता\nIdentity: अजिंक्य भोइटे · कंसल्टिंग का 9+ वर्षों का अनुभव\nLoan labels: होम लोन; प्रॉपर्टी पर लोन; बैलेंस ट्रांसफर; कमर्शियल और वर्किंग कैपिटल\nInsurance labels: जीवन बीमा; स्वास्थ्य बीमा; सामान्य बीमा\nSupporting insurance line: वाहन · घर · यात्रा · बिज़नेस\nBottom line: रेफरल पार्टनरशिप · ग्राहक सहायता\nAll campaign copy must be accurate Devanagari except the Money Friend brand name, which remains in English, and9+. Retain the English lettering within the supplied logo unchanged. Wrap long text sensibly while preserving every word and matra. Retain the source single restrained property illustration and simple icons. No additional buildings or characters.",
+      "generated_source": "/Users/siddheshdeshmukh/.codex/generated_images/01a10046-e2bb-7371-9859-7da94a9d24b2/exec-7a3aa261-29d9-4884-8a59-4763a29c18da.png",
+      "finished": true,
+      "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-partner-hi-12x7-v1.png",
+      "verification": {
+        "index": 25,
+        "campaign": "Partner with Money Friend",
+        "language": "Hindi",
+        "filename": "moneyfriend-partner-hi-12x7-v1.png",
+        "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-partner-hi-12x7-v1.png",
+        "width": 1200,
+        "height": 700,
+        "aspect_ratio": "12:7",
+        "minimum_white_padding": {
+          "top": 56,
+          "bottom": 56,
+          "left": 96,
+          "right": 96
+        },
+        "supplied_logo_insert_verified": true,
+        "logo_rectangle": {
+          "left": 130,
+          "top": 94,
+          "width": 227,
+          "height": 123
+        },
+        "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+        "bytes": 774485,
+        "sha256": "ac6e6e75bb8ecd11b390f35bcb32a153aa6aac73234a374f8b6ed50d0e4896d8"
+      },
+      "brand_clear_width": 290
+    }
+  ]
+}

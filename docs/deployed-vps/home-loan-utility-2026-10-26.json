@@ -1,0 +1,11 @@
+{
+  "image": "moneyfriend-prod-app:home-utility-20261026T062130Z",
+  "health": "ok",
+  "changed_binding": "home_loan/en",
+  "template": "utility_demo",
+  "unrelated_bindings_unchanged": 25,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0
+}

@@ -1,0 +1,16 @@
+INPUT FILES
+Image 1 (campaign edit target): /Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-home-loan-hi-12x7-v3.png
+Image 2 (supplied logo insert): /Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/brand/money-friend-logo-campaign.png
+
+Use case: compositing. Edit image1, the existing campaign. Image2 is the complete corrected Money Friend branding to insert. Produce ONE opaque white 12:7 LANDSCAPE image, intended final1200x700 pixels. Keep the existing campaign illustrations, palette, wording, order, visual detail and layout; change the branding only. The brand is now spelled Money Friend (M-O-N-E-Y), never Mony Friend. Replace every old brand word in the image with Money Friend. Replace the complete upper-left old logo with image2, preserving every monogram detail, rising bars, arrow, handshake, rupee, name, navy/gold colors and tagline. No redrawing, recoloring, simplification, cropping or distortion of logo artwork. Place complete corrected branding in a pure-white upper-left brand box x=16..315,y=12..222; logo centered within it, about260px wide at native proportions. Do not place any campaign text or artwork in that logo box. Keep all campaign copy exactly as specified. Keep every character, Hindi matra and punctuation complete. Add a little breathing room above and below content; keep text at least32px from every edge. The final production will add additional white top and bottom safety padding without cropping. Keep fonts bold and highly readable. No added objects, labels, watermarks, copy, rates, bank/insurer logos, WhatsApp UI, QR codes or buttons. Only ONE campaign image, no collage.
+
+EXACT DISPLAY TEXT
+Exact headline: 'होम लोन'.
+Exact supporting line: 'अपने घर की ओर अगला कदम'.
+Exact footer: 'शर्तें ऋणदाता की जाँच पर निर्भर हैं।'.
+All newly added text must be Hindi in accurate Devanagari, with correctly joined characters and no invented glyphs. The English lettering already inside the original logo stays unchanged. Use a clean, highly readable Devanagari font. Render the quoted wording verbatim; do not translate or add anything.
+
+
+
+FINAL EXPORT
+1200 × 700 px opaque PNG; strict 12:7. Reserve at least 56 pixels of completely white padding at the top and bottom, with all wording and logo inside the safe area. Insert the supplied logo artwork directly and proportionally rather than relying on its AI-rendered recreation. Suggested filename: moneyfriend-home-loan-hi-12x7-v3.png

@@ -1,0 +1,218 @@
+[
+  {
+    "name": "utility_loan_options_v1",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello,\nThe *LOAN OPTIONS* details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "2406215409910221"
+  },
+  {
+    "name": "utility_insurance_options_v2",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello,\nThe *INSURANCE OPTIONS* details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1124911770398842"
+  },
+  {
+    "name": "utility_life_insurance_v2",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello,\nThe *LIFE INSURANCE* plan details you requested from MoneyFriend are ready. \nYou can view the plan details using the button below."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1620728033157965"
+  },
+  {
+    "name": "utility_health_insurance",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi Customer,\nYour MoneyFriend - Health Insurance details are available to view.\nClick below to check."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1457802522900731"
+  },
+  {
+    "name": "utility_personal_loan",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi Customer,\nYour MoneyFriend - Personal Loan details are available to view.\nClick below to check."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1113216731512164"
+  },
+  {
+    "name": "utility_home_loan",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi Customer,\nYour MoneyFriend - Home Loan details are available to view.\nClick below to check."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1639092790931181"
+  },
+  {
+    "name": "utility_business_loan_v2",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello,\nThe *BUSINESS LOAN* details you requested from MoneyFriend are ready.\nYou can view the details using the button below."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1164079652816634"
+  },
+  {
+    "name": "utility_real_estate_partnership",
+    "status": "PENDING",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello, this is Ajinkya Bhoite from Money Friend.\n\nI’m following up on your enquiry about a partnership or loan and insurance support for your property buyers.\n\nTo help us understand your request, please specify the relevant service:\n\nLoan enquiries:\n• Home Loans\n• Loans Against Property (LAP)\n• Balance Transfers\n• Business Funding\n\nInsurance enquiries:\n• Life Insurance\n• Health Insurance\n• General Insurance\n\nYou can continue your partnership discussion, share details of the client requirement covered by your enquiry, or request a callback.\n\nPlease select the relevant option below."
+      },
+      {
+        "type": "FOOTER",
+        "text": "Reply STOP to stop promotional messages."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Discuss Partnership"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Help a Client"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Request a Call"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1598713488108755"
+  }
+]

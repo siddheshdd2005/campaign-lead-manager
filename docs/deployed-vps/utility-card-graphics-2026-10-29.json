@@ -1,0 +1,16 @@
+{
+  "image": "moneyfriend-prod-app:utility-card-visual-20261029T063110Z",
+  "health": "ok",
+  "change": "dashboard-only utility graphics with uniform campaign card sizing",
+  "template_bindings_unchanged": 32,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "historical_imports_and_names_unchanged": true,
+  "live_browser_verified": {
+    "cards": 19,
+    "unique_sizes": 1,
+    "utility_graphics": 6
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "utility_demo",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi Customer,\nYour MoneyFriend - Home Loan details are available to view.\nClick below to check."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Check Now"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          }
+        ]
+      }
+    ],
+    "category": "UTILITY",
+    "id": "1683030863433763"
+  },
+  {
+    "name": "monyfriend_home_loan_intro_v1",
+    "status": "APPROVED",
+    "language": "en",
+    "components": [
+      {
+        "type": "HEADER",
+        "format": "IMAGE"
+      },
+      {
+        "type": "BODY",
+        "text": "Thinking about your own home, or transferring an existing home loan? Money Friend can help you explore your options. Shall we talk?"
+      },
+      {
+        "type": "FOOTER",
+        "text": "Reply STOP to stop promotional messages."
+      },
+      {
+        "type": "BUTTONS",
+        "buttons": [
+          {
+            "type": "QUICK_REPLY",
+            "text": "Interested"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "Stop"
+          },
+          {
+            "type": "QUICK_REPLY",
+            "text": "More details"
+          }
+        ]
+      }
+    ],
+    "category": "MARKETING",
+    "id": "2196916104372820"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "image": "moneyfriend-prod-app:failed-audience-20261027T045947Z",
+  "health": "ok",
+  "change": "failed openings are retryable without discarding history",
+  "template_bindings_unchanged": 26,
+  "unrelated_containers_unchanged": 21,
+  "ports_unchanged": true,
+  "nginx_unchanged": true,
+  "real_test_messages_sent": 0,
+  "audience": {
+    "batch_id": "11387eae-7894-42f5-a065-9794075f6d89",
+    "total": 1001,
+    "eligible": 946,
+    "excluded": 55,
+    "exclusion_reasons": {
+      "Active conversation or human handover": 42,
+      "Duplicate phone number in this import.": 11,
+      "Opted out": 1,
+      "Invalid phone number.": 1
+    },
+    "oct24_failed_contacts": 933,
+    "oct24_failed_contacts_eligible": 933,
+    "meta_templates_checked": 30,
+    "history_counts_unchanged": true,
+    "history_counts": {
+      "campaigns": 22,
+      "conversations": 11743,
+      "customers": 16739,
+      "messages": 11962,
+      "recipients": 16652
+    },
+    "messages_sent_during_verification": 0
+  }
+}

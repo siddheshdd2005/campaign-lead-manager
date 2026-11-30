@@ -1,0 +1,678 @@
+[
+  {
+    "index": 0,
+    "campaign": "Personal Loan",
+    "language": "English",
+    "filename": "moneyfriend-personal-loan-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-personal-loan-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 798840,
+    "sha256": "241f794b05b1df8a1326083b4ecf8276a974e2bed5004680052ec5539f9539bf"
+  },
+  {
+    "index": 1,
+    "campaign": "Personal Loan",
+    "language": "Hindi",
+    "filename": "moneyfriend-personal-loan-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-personal-loan-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 789159,
+    "sha256": "a443a25f9a711e4dd70546b1710341263ccb1141f4a8a00ae6367be88d00de07"
+  },
+  {
+    "index": 2,
+    "campaign": "Home Loan",
+    "language": "English",
+    "filename": "moneyfriend-home-loan-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-home-loan-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 1040664,
+    "sha256": "f7dff4196b14c15ff66a394549452bd7da349930416923b0c4996803f993e5b3"
+  },
+  {
+    "index": 3,
+    "campaign": "Home Loan",
+    "language": "Hindi",
+    "filename": "moneyfriend-home-loan-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-home-loan-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 958167,
+    "sha256": "be778f36025d9c29dff403f6a630880fd13132009de96f3f95f8a8ce01daf70c"
+  },
+  {
+    "index": 4,
+    "campaign": "Business Loan",
+    "language": "English",
+    "filename": "moneyfriend-business-loan-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-business-loan-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 1047227,
+    "sha256": "150ff1c65fe09df8031acd08226307fbbe10581594b134f671f99b4fb11b2365"
+  },
+  {
+    "index": 5,
+    "campaign": "Business Loan",
+    "language": "Hindi",
+    "filename": "moneyfriend-business-loan-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-business-loan-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 1031472,
+    "sha256": "9b7206be20f6a36575e830c90b49282216193df0881a4949037be4d3072e9760"
+  },
+  {
+    "index": 6,
+    "campaign": "Loan Against Property",
+    "language": "English",
+    "filename": "moneyfriend-loan-against-property-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loan-against-property-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 992316,
+    "sha256": "d8f283c2119e741cddb6dda462594719eb14f15e531dd7ef30bb1e4222e1aff8"
+  },
+  {
+    "index": 7,
+    "campaign": "Loan Against Property",
+    "language": "Hindi",
+    "filename": "moneyfriend-loan-against-property-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loan-against-property-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 999618,
+    "sha256": "12999316fff4e28eb769f7b74bb1d0900847d0788bd46fa355a87f611995026f"
+  },
+  {
+    "index": 8,
+    "campaign": "Education Loan",
+    "language": "English",
+    "filename": "moneyfriend-education-loan-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-education-loan-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 758171,
+    "sha256": "e8cdb92ee56406c011f6354bc172f403dede060884bdf67b29ca4b033ed15636"
+  },
+  {
+    "index": 9,
+    "campaign": "Education Loan",
+    "language": "Hindi",
+    "filename": "moneyfriend-education-loan-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-education-loan-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 848383,
+    "sha256": "c8737d5d94ba75ff4f9a91ba910c5315f5bda4c81deb5ae417c4f8d2e26d1657"
+  },
+  {
+    "index": 10,
+    "campaign": "Vehicle Loan",
+    "language": "English",
+    "filename": "moneyfriend-vehicle-loan-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-vehicle-loan-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 939470,
+    "sha256": "38d6aa8e4acd3065a07c8298dc73a87f67970d35e758030b7b9b432222d24e2b"
+  },
+  {
+    "index": 11,
+    "campaign": "Vehicle Loan",
+    "language": "Hindi",
+    "filename": "moneyfriend-vehicle-loan-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-vehicle-loan-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 934587,
+    "sha256": "e7803de806c347a9058dbd503e1c62e26a7373aa6eb1aaee375d9ae46478fc58"
+  },
+  {
+    "index": 12,
+    "campaign": "Life Insurance",
+    "language": "English",
+    "filename": "moneyfriend-life-insurance-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-life-insurance-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 879860,
+    "sha256": "b3b430a560f35ede40f09bc973352b3a4ce1635b47cb65dad24162938b8cd4f6"
+  },
+  {
+    "index": 13,
+    "campaign": "Life Insurance",
+    "language": "Hindi",
+    "filename": "moneyfriend-life-insurance-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-life-insurance-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 861466,
+    "sha256": "a8906a38fa4c6be37c53f0db7e4f40879efe37edd20db28d9c6ed52d8487bb41"
+  },
+  {
+    "index": 14,
+    "campaign": "Health Insurance",
+    "language": "English",
+    "filename": "moneyfriend-health-insurance-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-health-insurance-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 761473,
+    "sha256": "c930ec73d5a7c0df961b027f4bd86895e58c0243e85b4896929579764560394b"
+  },
+  {
+    "index": 15,
+    "campaign": "Health Insurance",
+    "language": "Hindi",
+    "filename": "moneyfriend-health-insurance-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-health-insurance-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 836471,
+    "sha256": "3b542507d09119bb67c72a5cce0de68feb55a0f7850066dbe0a495643adf34de"
+  },
+  {
+    "index": 16,
+    "campaign": "General Insurance",
+    "language": "English",
+    "filename": "moneyfriend-general-insurance-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-general-insurance-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 734524,
+    "sha256": "ec3b0357e99485d48e828dcef1f214d45073ff61383fc678667a980367062e10"
+  },
+  {
+    "index": 17,
+    "campaign": "General Insurance",
+    "language": "Hindi",
+    "filename": "moneyfriend-general-insurance-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-general-insurance-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 677421,
+    "sha256": "906831c4e896cbe036b2eb9b72088cdf77a1d7925ab73405257e77ebff12a7be"
+  },
+  {
+    "index": 18,
+    "campaign": "All Loan Products",
+    "language": "English",
+    "filename": "moneyfriend-loans-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 709510,
+    "sha256": "9ce24402f4816248c21e55f1f414a79e8733f95ef58bef5c8514299461c23ba1"
+  },
+  {
+    "index": 19,
+    "campaign": "All Loan Products",
+    "language": "Hindi",
+    "filename": "moneyfriend-loans-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 674552,
+    "sha256": "5aa224570801337b2d7c851f99f79e015f9a11cc17cfc5feced215a1d914e597"
+  },
+  {
+    "index": 20,
+    "campaign": "All Insurance Products",
+    "language": "English",
+    "filename": "moneyfriend-insurance-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-insurance-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 860744,
+    "sha256": "3bcf27e8051910856da9bbe30908c61fda198162303437246126a2771170a915"
+  },
+  {
+    "index": 21,
+    "campaign": "All Insurance Products",
+    "language": "Hindi",
+    "filename": "moneyfriend-insurance-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-insurance-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 844337,
+    "sha256": "f089f237c3ab90b200d6b8fdc19c2c08d51b3c8aebd41e0904ac72c2bdac6396"
+  },
+  {
+    "index": 22,
+    "campaign": "Loans and Insurance",
+    "language": "English",
+    "filename": "moneyfriend-loans-insurance-en-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-loans-insurance-en-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 796127,
+    "sha256": "53bdc8bbae19c46e5d11674a6c49822816440e841c32323d788c1ee1d4ef3d78"
+  },
+  {
+    "index": 23,
+    "campaign": "Loans and Insurance",
+    "language": "Hindi",
+    "filename": "moneyfriend-loans-insurance-hi-12x7-v3.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-loans-insurance-hi-12x7-v3.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 881692,
+    "sha256": "e24a9f42d18d0859f631c029c51e79c8728ffa90156c02d32a420c349e75f4d6"
+  },
+  {
+    "index": 24,
+    "campaign": "Partner with Money Friend",
+    "language": "English",
+    "filename": "moneyfriend-partner-en-12x7-v2.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/English/moneyfriend-partner-en-12x7-v2.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 764910,
+    "sha256": "1a551c42fb4db2442678ffadc9882992bba38dd05b048505ba994ed98f59ad29"
+  },
+  {
+    "index": 25,
+    "campaign": "Partner with Money Friend",
+    "language": "Hindi",
+    "filename": "moneyfriend-partner-hi-12x7-v1.png",
+    "final_path": "/Users/siddheshdeshmukh/Desktop/Insurance whatsapp project/assets/campaigns/moneyfriend-12x7-2026-10-07/Hindi/moneyfriend-partner-hi-12x7-v1.png",
+    "width": 1200,
+    "height": 700,
+    "aspect_ratio": "12:7",
+    "minimum_white_padding": {
+      "top": 56,
+      "bottom": 56,
+      "left": 96,
+      "right": 96
+    },
+    "supplied_logo_insert_verified": true,
+    "logo_rectangle": {
+      "left": 130,
+      "top": 94,
+      "width": 227,
+      "height": 123
+    },
+    "logo_processing": "Trim exterior white canvas only; proportionally resize original attached artwork; no redraw, recolor or artwork crop",
+    "bytes": 774485,
+    "sha256": "ac6e6e75bb8ecd11b390f35bcb32a153aa6aac73234a374f8b6ed50d0e4896d8"
+  }
+]
