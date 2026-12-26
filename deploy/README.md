@@ -1,6 +1,6 @@
 # Money Friend VPS deployment
 
-Current production image, verified 30 November 2026: `moneyfriend-prod-app:customer-search-20261106T054448Z`. The active VPS source and runtime image match this checkout's application code, dependency locks, workflow catalogue and required assets. README files are maintained locally for the current repository.
+Current production image, verified 3 December 2026: `moneyfriend-prod-app:customer-search-20261106T054448Z`. The active VPS source and runtime image match this checkout's application code, dependency locks, workflow catalogue and required assets. The source-tree documentation and build exclusions are synchronized with this checkout. Shared non-secret runtime settings and dashboard preferences match the VPS; local origins, database paths and credentials remain specific to the local environment.
 
 The 27 November cleanup removed previous deployment bundles, old image tags and obsolete host frontend bundles. Historical rollout paths below document past changes and may no longer exist. The live application remains under `/opt/moneyfriend/app`, with production data and secrets in their separate directories. A verified current recovery archive is retained under `/opt/moneyfriend/backups/moneyfriend-current-recovery-20261127T091817Z.tar.gz`; daily backup rotation remains enabled.
 

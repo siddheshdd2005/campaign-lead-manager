@@ -2,7 +2,7 @@
 
 React dashboard and Python FastAPI backend for 21 WhatsApp loan, insurance and real estate agent partnership campaigns. The 13 marketing campaigns have English and Hindi openings with campaign images. Eight English-only Utility campaigns appear first and use text openings with dashboard-only icons. They cover Home Loan, Personal Loan, Business Loan, Health Insurance, Life Insurance, Insurance Options, Loan Options and Real Estate Agent Partnership. Each Utility campaign reuses its corresponding product's follow-up flow. Subsequent questions use interactive messages inside the customer-service window, then hand over to the team. The runtime catalogue defines the exact opening messages and buttons.
 
-The source, dependency locks, deployment configuration, assets and active frontend build were compared with the VPS and running Docker image on 30 November 2026. The current deployed image is `moneyfriend-prod-app:customer-search-20261106T054448Z`. The repository also includes local development scripts and design/reference documents. Dated documents describe earlier versions; `flows/runtime_flow_v1.json` is the current message and workflow definition.
+The source, dependency locks, deployment configuration, assets and active frontend build were compared with the VPS and running Docker image on 3 December 2026. The current deployed image is `moneyfriend-prod-app:customer-search-20261106T054448Z`. The repository also includes local development scripts and design/reference documents. Dated documents describe earlier versions; `flows/runtime_flow_v1.json` is the current message and workflow definition.
 
 ## Prepare a new repository
 
